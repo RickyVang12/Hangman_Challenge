@@ -1,13 +1,10 @@
 # Hangman Challenge
 
 ## Project Description
-Hangman Challenge is a C++ console-based word guessing game developed by Team Code Master for the CSCE A201 group project.
+Hangman Challenge is a C++ console-based word guessing game.
 
 The game allows players to enjoy Hangman in Single Player or Two Player mode.
 
-## Team Members
-- Ricky Vang
-- Chris
 
 ## Game Features
 - Single Player mode
@@ -29,9 +26,3 @@ The game allows players to enjoy Hangman in Single Player or Two Player mode.
 
 ## Programming Language
 C++
-
-## Course
-CSCE A201
-
-## Team Name
-Code Master
